@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil CBT</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="result-container">
+
+        <div class="result-card">
+
+            <h1>HASIL CBT</h1>
+
+            <div class="score" id="score">
+                0
+            </div>
+
+            <p id="status"></p>
+
+            <button onclick="window.location.href='index.html'">
+                Kembali
+            </button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        const score = localStorage.getItem('score');
+
+        const total = localStorage.getItem('total');
+
+        const finalScore = Math.round((score / total) * 100);
+
+        document.getElementById('score').innerHTML =
+        finalScore;
+
+        if(finalScore >= 75){
+
+            document.getElementById('status').innerHTML =
+            'Selamat Anda Lulus';
+
+        }else{
+
+            document.getElementById('status').innerHTML =
+            'Anda Belum Lulus';
+
+        }
+
+    </script>
+
+</body>
+</html>

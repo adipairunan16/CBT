@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>CBT TKJ Modern</title>
+
+    <link rel="stylesheet"
+    href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="background-glow"></div>
+
+    <!-- BUTTON GURU -->
+
+    <button class="guru-btn"
+    onclick="openGuruLogin()">
+
+        Login Guru
+
+    </button>
+
+    <!-- POPUP GURU -->
+
+    <div class="guru-popup"
+    id="guruPopup">
+
+        <div class="guru-card">
+
+            <h2>Login Guru</h2>
+
+            <form id="guruForm">
+
+                <input
+                    type="text"
+                    id="guruUsername"
+                    placeholder="Username Guru"
+                    required
+                >
+
+                <input
+                    type="password"
+                    id="guruPassword"
+                    placeholder="Password Guru"
+                    required
+                >
+
+                <button type="submit"
+                class="login-btn">
+
+                    Login
+
+                </button>
+
+            </form>
+
+            <button class="close-btn"
+            onclick="closeGuruLogin()">
+
+                Tutup
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- LOGIN SISWA -->
+
+    <div class="container">
+
+        <div class="login-card">
+
+            <div class="logo-area">
+
+                <div class="logo-circle">
+                    TKJ
+                </div>
+
+                <h1>
+                    CBT TKJ
+                </h1>
+
+                <p>
+                    Computer Based Test Modern
+                </p>
+
+            </div>
+
+            <form id="loginForm">
+
+                <div class="input-group">
+
+                    <input
+                        type="text"
+                        id="nisn"
+                        placeholder="Masukkan NISN"
+                        required
+                    >
+
+                </div>
+
+                <div class="input-group">
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Masukkan Password"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit"
+                class="login-btn">
+
+                    Login Siswa
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="js/app.js"></script>
+
+</body>
+</html>

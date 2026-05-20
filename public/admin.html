@@ -1,0 +1,99 @@
+    <link rel="stylesheet"
+    href="css/style.css">
+
+
+<body>
+<button class="logout-btn" onclick="logout()">
+    Logout
+</button>
+    <div class="admin-container">
+
+        <div class="admin-header">
+
+            <div class="admin-title">
+                Admin CBT TKJ
+            </div>
+
+        </div>
+
+        <!-- FORM TAMBAH SOAL -->
+
+        <div class="add-question-card">
+
+            <h2>Tambah Soal</h2>
+
+            <br>
+
+            <div class="form-grid">
+
+                <input
+                    type="text"
+                    id="question"
+                    placeholder="Masukkan soal"
+                    class="full-width"
+                >
+
+                <input
+                    type="text"
+                    id="option1"
+                    placeholder="Option A"
+                >
+
+                <input
+                    type="text"
+                    id="option2"
+                    placeholder="Option B"
+                >
+
+                <input
+                    type="text"
+                    id="option3"
+                    placeholder="Option C"
+                >
+
+                <input
+                    type="text"
+                    id="option4"
+                    placeholder="Option D"
+                >
+
+                <input
+                    type="text"
+                    id="answer"
+                    placeholder="Jawaban benar"
+                    class="full-width"
+                >
+
+            </div>
+
+            <button
+                class="add-btn"
+                onclick="addQuestion()">
+
+                Tambah Soal
+
+            </button>
+
+        </div>
+
+        <!-- DAFTAR SOAL -->
+
+        <div class="question-section">
+
+            <h2>Daftar Soal</h2>
+
+            <br>
+
+            <div
+                class="question-list"
+                id="questionList">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/admin.js"></script>
+
+</body>
